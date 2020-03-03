@@ -1,7 +1,7 @@
 _Mycofarm is a community-based approach to addressing homeless, climate change, food security, economic equity, and waste regeneration, and, in the process, transform our city into a livable, joyful and just place._
 
 ## The problem
-**Our community needs shelter. **2,165 people were reported as homeless according to the Lane County 2019 Unsheltered Point in Time Count, 75% of the total were experiencing unsheltered homelessness. The Universal Declaration of Human Rights states that “Everyone has the right to a standard of living adequate for health and well-being, nd the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control.”
+**Our community needs shelter.** 2,165 people were reported as homeless according to the Lane County 2019 Unsheltered Point in Time Count, 75% of the total were experiencing unsheltered homelessness. The Universal Declaration of Human Rights states that “Everyone has the right to a standard of living adequate for health and well-being, nd the right to security in the event of unemployment, sickness, disability, widowhood, old age or other lack of livelihood in circumstances beyond his control.”
 
 **Our community needs food security.** Some 527,000 Oregonians are food insecure, including more than 173,000 children and Lane County’s food insecurity rates are among the highest in the state. Food security is “condition in which all community residents obtain a safe, culturally acceptable, nutritionally adequate diet through a sustainable food system that maximizes community self-reliance, social justice, and democratic decision-making.”
 
